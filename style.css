@@ -1,0 +1,327 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --primary-colour: #1d3022;
+    --secondary-colour: #29573b;
+    --accent-colour: #d4af37;
+    --navbar-link-hover: #a82f53;
+}
+
+@keyframes fadein {
+    from {opacity: 0;}
+    to {opacity: 1;}
+}
+
+html,
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Montserrat', italic;
+    background-color: #1d3022;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='152' height='152' viewBox='0 0 152 152'%3E%3Cg fill-rule='evenodd'%3E%3Cg id='temple' fill='%2329573b' fill-opacity='0.4'%3E%3Cpath d='M152 150v2H0v-2h28v-8H8v-20H0v-2h8V80h42v20h20v42H30v8h90v-8H80v-42h20V80h42v40h8V30h-8v40h-42V50H80V8h40V0h2v8h20v20h8V0h2v150zm-2 0v-28h-8v20h-20v8h28zM82 30v18h18V30H82zm20 18h20v20h18V30h-20V10H82v18h20v20zm0 2v18h18V50h-18zm20-22h18V10h-18v18zm-54 92v-18H50v18h18zm-20-18H28V82H10v38h20v20h38v-18H48v-20zm0-2V82H30v18h18zm-20 22H10v18h18v-18zm54 0v18h38v-20h20V82h-18v20h-20v20H82zm18-20H82v18h18v-18zm2-2h18V82h-18v18zm20 40v-18h18v18h-18zM30 0h-2v8H8v20H0v2h8v40h42V50h20V8H30V0zm20 48h18V30H50v18zm18-20H48v20H28v20H10V30h20V10h38v18zM30 50h18v18H30V50zm-2-40H10v18h18V10z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.use-transition {
+    color: var(--accent-colour);
+    text-decoration: none;
+    transition: text-decoration-color 300ms, color 300ms;
+    text-decoration: underline 1px rgba(0, 0, 0, 0);
+}
+
+.use-transition:hover {
+    color: var(--navbar-link-hover);
+    text-decoration-color: var(--navbar-link-hover);
+}
+
+.navbar-container,
+.footer-container {
+    display: flex;
+    background-color: rgba(41, 87, 59, 0.5);
+
+    justify-content: space-around;
+    align-items: center;
+    
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    position: relative;
+    z-index: 1;
+}
+
+.navbar-container div,
+.footer-container div {
+    margin: 10px;
+    padding: 20px;
+    font-size: 30px;
+    
+    text-align: center;
+}
+
+.bg-img {
+    text-align: center;
+    top: 0;
+    position: absolute;
+    z-index: 0;
+    border: var(--primary-colour) solid 4px;
+}
+
+.bg-img img {
+    filter: brightness(37%);
+}
+
+.navbar-logo,
+.footer-logo {
+    line-height: 0%;
+}
+
+.navbar-logo h6 ,
+.footer-logo h6 {
+    padding: 0;
+    margin-top: 0;
+    margin-bottom: 0px;
+    font-size: 23px
+}
+
+.navbar-logo p,
+.footer-logo p {
+    padding: 0;
+    margin-bottom: 0;
+    font-size: 20px;
+}
+
+.no-transition {
+    text-decoration: none;
+    transition: none;
+    color: var(--accent-colour);
+}
+
+.no-transition a::after {
+    color: var(--accent-colour);
+    text-decoration: none;
+}
+
+.no-select {
+    -webkit-touch-callout: none;
+    -webkit-user-select: none;
+    -khtml-user-select: none;
+    -moz-user-select: none;
+    -ms-user-select: none;
+    user-select: none;
+}
+
+.hero-header {
+    font-size: 112px;
+    font-weight: 300;
+    z-index: 1;
+    position: relative;
+    color: var(--accent-colour);
+    font-family: 'Montserrat', italic;
+    text-align: center;
+    animation-delay: 0.5s;
+    animation-name: fadein;
+    animation-duration: 1500ms;
+    animation-fill-mode: backwards;
+    margin-bottom: 10px
+}
+
+.hero-content {
+    font-size: 40px;
+    font-weight: 200;
+    z-index: 1;
+    position: relative;
+    color: var(--accent-colour);
+    font-family: 'Montserrat', italic;
+    text-align: center;
+    animation-delay: 2s;
+    animation-name: fadein;
+    animation-duration: 1500ms;
+    animation-fill-mode: backwards;
+    margin-top: 0;
+    padding-left: 35px;
+    padding-right: 35px;
+}
+
+.hero {
+    margin-top:200px;
+}
+
+.main-content {
+    text-align: center;
+    font-size: 28px;
+    color: var(--accent-colour);
+    z-index: 1;
+    position: relative;
+    margin-top: 350px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    margin-right: 200px;
+    margin-left: 200px;
+    border: #42825b 2px solid;
+    border-radius: 13px;
+    background-color: var(--secondary-colour);
+}
+
+.paragraph-body {
+    font-size: 17px;
+    text-align: justify;
+    padding-left: 13%;
+    padding-right: 13%;
+}
+
+.img-desc-container {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    position: relative;
+    z-index: 1;
+
+    gap: 5px;
+}
+
+.img-desc-container p {
+    font-size: 14px;
+    text-align: justify;
+    padding-left: 30px;
+    padding-right: 30px;
+}
+
+.img-desc-container div {
+    width: 40%;
+}
+
+.img-desc-container img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    border: var(--primary-colour) solid 2px;
+}
+
+button {
+    font-size: 25px;
+    border-radius: 10px;
+    font-family: 'Montserrat', italic;
+    font-weight: 500;
+    color: var(--accent-colour);
+    padding: 20px 60px 20px 60px;
+    background-color: var(--primary-colour);
+    border: #42825b solid 3px;
+    transition: background-color 400ms;
+}
+
+button:hover {
+    background-color: var(--navbar-link-hover);
+    cursor: pointer;
+}
+
+.img-desc-container-2 {
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+    
+    flex-direction: row;
+    flex-wrap: wrap;
+
+    position: relative;
+    z-index: 1;
+
+    gap: 5px;
+}
+
+.img-desc-container-2 p {
+    font-size: 14px;
+    text-align: justify;
+    padding-left: 10px;
+    padding-right: 30px;
+}
+
+.img-desc-container-2 div {
+    width: 40%;
+}
+
+.img-desc-container-2 img {
+    width: 100%;
+    height: auto;
+    border-radius: 15px;
+    border: var(--primary-colour) solid 2px;
+}
+
+.hotel-desc-container {
+    display: flex;
+
+    justify-content: space-around;
+    align-items: center;
+    
+    flex-direction: column;
+    flex-wrap: wrap;
+
+    position: relative;
+    z-index: 1;
+}
+
+.hotel-desc-container div {
+    height: 30%;
+    width: 100%;
+}
+
+.hotel-desc-container p {
+    font-size: 23px;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 200;
+    margin-top: 0;
+    margin-bottom: 0;
+}
+
+.hotel-desc-container h6 {
+    font-size: 30px;
+    text-align: center;
+    padding-left: 10px;
+    padding-right: 10px;
+    font-weight: 400;
+    margin-top: auto;
+    margin-bottom: 0;
+}
+
+.checked {
+    color: orange;
+}
+
+.unchecked {
+    color: rgb(30,30,30);
+}
+
+.collapsible {
+    background-color: var(--primary-colour);
+    color: var(--accent-colour);
+    cursor: pointer;
+    padding: 18px;
+    width: 75%;
+    border: #42825b solid 3px;
+    text-align: center;
+    font-size: 23px;
+    font-family: 'Montserrat', italic;
+}
+
+.active,
+.collapsible:hover {
+    background-color: var(--navbar-link-hover);
+}
+
+.collapsible-content {
+    overflow: hidden;
+    background-color: #42825b;
+    max-height: 0;
+    border: none;
+    transition: max-height 0.2s ease-out;
+    width: 75%;
+    text-align: center;
+    margin: auto;
+    border-radius: 10px;
+}
